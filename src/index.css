@@ -1,0 +1,29 @@
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  min-width:320px;
+  min-height:100vh;
+  font-family:'DM Sans',sans-serif;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible{
+  outline:2px solid #398779;
+  outline-offset:2px;
+}
+
+::selection{
+  background:#dcebe6;
+  color:#263238;
+}
